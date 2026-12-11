@@ -12,12 +12,14 @@ website:
         text: Background
       - href: methods/methods.qmd
         text: Methods
-      - href: analysis_discussion/between_a_d.qmd
-        text: Between Participant Data Analysis
       - href: analysis_discussion/within_a_d.qmd
         text: Within Participant Data Analysis
+      - href: analysis_discussion/between_a_d.qmd
+        text: Between Participant Data Analysis
+      - href: conclusions/conclusions.qmd
+        text: Conclusions
       - href: sources.qmd
-        text: Sources
+        text: Reference Info
 
 format:
   html:
