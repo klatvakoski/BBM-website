@@ -35,11 +35,9 @@ A python pipeline was used to process and analyze the data. OpenCap data was pul
 
 ![Data processing pipeline](images/Pipeline.png){fig-alt="Diagram showing data processing pipeline."}
 
-The following angles were analyzed in this study: hip flexion, hip adduction angle (as a proxy for knee valgus angle), hip internal rotation (reported as negative hip rotation values), knee flexion angle (reported as knee angle), and trunk extension angle. This resulted in a total of nine joint angles as all but trunk extension were measured on both the right and left side of the body. These are all angles that are frequently studied in the literature when looking at squats. These angles were analyzed both within participants and between participant groups. 
-In the within participant case, each angle’s data (five data points from the five squats) were compared between loading conditions using the ANOVA test. If the test was significant, two sided T-tests were performed between each loading condition (three tests). In the between participant case, each participant’s angle data for a specific loading condition was averaged. Then the average angle per condition from all participants were combined into average angles per condition for the untrained group and the trained group. T-tests were performed between each angle at each loading condition. In both cases, only statistically significant differences are reported due to the vast amount of tests performed. 
+The following angles were analyzed in this study: hip flexion, hip adduction angle (as a proxy for knee valgus angle), hip internal rotation (reported as hip rotation), knee flexion angle (reported as knee angle), and trunk extension angle. This resulted in a total of nine joint angles as all but trunk extension were measured on both the right and left side of the body. These are all angles that are frequently studied in the literature when looking at squats. These angles were analyzed both within participants and between participant groups. 
 
+For each squat, the maximums of hip flexion angle, hip rotation angle, and knee angle were extracted. Since the extremes of interest for hip adduction angle and trunk extension angle are reported as negative values from OpenCap, and the minimums of each of these angles were extracted. To standardize across plots, we present the absolute value of the all of these angles.
 
-
-
-
-
+In the between-participant analysis, each participant’s angle data for a specific loading condition was averaged. Then, the average angle per condition were grouped into two datasets based on whether the participant was trained or untrained. Two-sided t-tests were performed between each angle at each loading condition.
+In the within-participant analysis, each participant was analyzed individually. Each angle’s data (five data points from the five squats) was compared between the three loading conditions using a one-way ANOVA test. If the test was significant (p < 0.05), two-sided t-tests were performed between each loading condition (three tests). A Bonferroni correction was applied to account for running multiple statistical analyses at once.

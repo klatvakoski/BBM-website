@@ -19,7 +19,7 @@ Here is an example of what one set of squats would look like for each participan
 ![Example Angles Extracted](images/example_angles_plot.png) 
 
 
-The angles of interest for hip adduction and trunk extension are reported as negative values for the squats over time, but to normalize our data, we have used the absolute value of each these minimums. Therefore, all future data presents these as positive values.
+The angles of interest for hip adduction and trunk extension are reported as negative values for the squats over time, but to normalize our data, we have used the absolute value of each of these minimums. Therefore, all future data presents these as positive values.
 
 The following data was found comparing the average angle maximum or minimums across 3 loading conditions within participants. 
 
@@ -73,4 +73,4 @@ As we continue our data analysis, we will also include a table of the angles and
 
 Based on a one-way ANOVA and 3 pairs of two-sided t-tests, adjusted using the Bonferroni correction, every participant had at least one angle that showed a statistically significant change between loading conditions. Across several participants, there is a decrease in hip flexion angle as the weight increases (i.e. participants tend to lean less far forward). Additionally, many participants showed increased hip adduction (hip angling inward) over increased loading. For half of the participants, trunk extension increased over loading. 
 
-These results tentatively confirm our hypothesis. The hip adduction angle, as a proxy for knee valgus angle, showed an increase as weight increases, which matches our expectation of a worsening squat form over time. Trunk extension follows the same pattern. The decrease in hip flexion that we noticed matches our expectation for participants squatting lower than optimal as heavier weight is added. We will continue this analysis to better quantify results. 
+These results tentatively confirm our hypothesis. The hip adduction angle, as a proxy for knee valgus angle, showed an increase as weight increases, which matches our expectation of a worsening squat form with increasing load. Trunk extension follows the same pattern. The decrease in hip flexion that we noticed matches our expectation for participants squatting lower than optimal as heavier weight is added.
