@@ -4,8 +4,8 @@ title: "Methods"
 ---
 
 ## Participant Recruitment
-We collected data from 14 people, who were selected from respondents to a google form sent out to the student body. As a result all participants were college students between the ages of 18-22. Five participants had no formal coaching on proper squat form, while 9 participants had received some form of formal coaching, such as from athletics coaches. Overall, almost all participants were athletes to some extent, even if they hadn't had formal coaching. To follow OSHA safety guidelines, loading was capped at 50lbs. Therefore, to standardize the loading based on bodyweight percentage, no participants above 200lbs were selected for this experiment.
-After informing the participants of the risks of the study and obtaining consent, we will collected the the following background information for each participant, which was kept anonymous and confidential:
+We collected data from 14 people, who were selected from respondents to a google form sent out to the student body. Nine participants were considered "trained" while the othr five were considered "untrained." Trained participants had previously received formal coaching on squat form from athletics coaches (college or high school). Untrained participants had not previously received formal coaching, but could have learned about squatting form from peers or the internet. To follow OSHA safety guidelines, loading was capped at 50lbs. Therefore, to standardize the loading based on bodyweight percentage, no participants above 200lbs were selected for this experiment (maximum of 25% loading).
+After informing the participants of the risks of the study and obtaining consent, we collected the following background information for each participant, which was kept anonymous and confidential:
 
 * Height
 * Weight
@@ -28,10 +28,6 @@ We tested 3 levels of weight (0%, 10%, and 25% of bodyweight) across participant
 At the start of a session, the following information was provided to setup a participant in OpenCap: weight, height, age, and specification that the participant was unimpaired. Once the session was finished, the data was automatically uploaded to the cloud, which used the Lai model from OpenCap, which uses the model and that data collected to optimize the best fit for marker positions throughout time and report inverse kinematics and inverse dynamics. More in-depth information on OpenCap processing can be found on the OpenCap website, and in Uhlrich et al., 2023.
 
 Each round of 5 squats was captured together in one OpenCap video. Between rounds, participants took a 2-minute rest to minimize any possible effects of fatigue (Martorelli et al., 2015). For the first round of squatting (0% loading case) the participant was asked to put a hand in the air and then drop it before starting the squats in order to synchronize the cameras (Mobilize Center, 2022). For the 10% and 25% loading cases, the participants were instructed to hold a handheld weight in front of them while squatting. A new session was started each time a new participant’s data was recorded.  
-
-::: {style="text-align: center;"}
-{{< video videos\ParticipantJblur.mp4 width="800" height="450">}}
-:::
 
 ## Data processing
 	
