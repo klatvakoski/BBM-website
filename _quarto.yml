@@ -17,7 +17,7 @@ website:
       - href: analysis_discussion/between_a_d.qmd
         text: Between Participant Data Analysis
       - href: conclusions/conclusions.qmd
-        text: Conclusions
+        text: Implications
       - href: sources.qmd
         text: Reference Info
 

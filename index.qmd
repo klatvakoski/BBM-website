@@ -7,7 +7,7 @@ about:
 ---
 **[BBM (Best BioMechanics) is a team project researching squat biomechanics using OpenCap and OpenSim, and learning about data processing along the way!]{style="color: #27A6F5;"}**
 
-**[Team members: Annette Chang, Katie Latvakoski, Elodie Serres]{style="color: #27A6F5;"}**
+**[Team members: Annette Chang, Katie Latvakoski, & Elodie Serres]{style="color: #27A6F5;"}**
 
 ## Objective
 
