@@ -3,7 +3,7 @@ title: "Analysis and Discussion Within Participants"
 
 ---
 
-Within participants, as load is added, we expected to see improper form through an increase in knee valgus angle/hip adduction angle and trunk extension. We anticipated that there could be multiple types of improper form. If the participant didn’t squat as low as is optimal or leaned forward excessively, we expected a decrease in knee flexion angles and an increase in hip flexion angles. If the participant squatted lower than optimal, we expected an increase in knee flexion angles and a decrease in hip flexion angles. 
+Within participants, as load is added, we expected to see improper form through an increase in knee valgus angle/hip adduction angle and trunk extension. We anticipated that there could be multiple types of improper form. If the participant didn’t squat as low or leaned forward excessively, we expected a decrease in knee flexion angles and an increase in hip flexion angles. If the participant squatted lower, we expected an increase in knee flexion angles and a decrease in hip flexion angles. 
 
 ## Results & Discussion
 For each participant, we extracted the following angles:
@@ -16,24 +16,38 @@ For each participant, we extracted the following angles:
 
 Here is an example of what one set of squats would look like for each participant:
 
-![Example Angles Extracted](images/example_angles_plot.png) 
+![Example Angles Extracted for Participant _ Across Time (s)](images/example_angles_plot.png) 
 
 
-The angles of interest for hip adduction and trunk extension are reported as negative values for the squats over time, but to normalize our data, we have used the absolute value of each of these minimums. Therefore, all future data presents these as positive values.
+The angles of interest for hip adduction and trunk extension are reported as negative values for the squats over time, but to normalize our data, we have used the absolute value of each of these minimums. Therefore, all future data presents these as positive values. When referring to "greater hip adduction" or "greater trunk extension," we are referring to a more negative angle in the pure extracted data, which corresponds to the larger absolute value shown in our plots.
 
-The following data was found comparing the average angle maximum or minimums across 3 loading conditions within participants. To visualize trends across this data, the angles for which the most participants showed statistical significance across at least one pair of loading conditions were plotted with a mixed effects model. This included hip flexion, hip adduction, and trunk extension.
+The following data was found comparing the average angle maximum or minimums across 3 loading conditions within participants. To visualize trends across this data, the angles for which the most participants showed statistical significance across at least one pair of loading conditions were plotted with a mixed effects model. This included hip flexion, hip adduction, and trunk extension. The full results by participant are provided for reference at the bottom of this page.
 
 Based on a one-way ANOVA and 3 pairs of two-sided t-tests, adjusted using the Bonferroni correction, every participant had at least one angle that showed a statistically significant change (p < 0.05) between loading conditions. 
 
 ### Hip Flexion
-![Mixed Effects Model for Hip Flexion Angle (l) Across Loading](images/mem_chart_HipFlexion(l).png)
-![Mixed Effects Model for Hip Flexion Angle (r) Across Loading](images/mem_chart_HipFlexion(r).png)
+::: {layout-ncol=2}
+
+![](images/mem_chart_HipFlexion(l).png)
+
+![](images/mem_chart_HipFlexion(r).png)
+
+:::
+
+[Mixed Effects Model for Hip Flexion Angle Across Loading]{.figure-caption}
 
 12 participants showed significant change across loading for hip flexion in the left leg, as did 11 participants for the right leg. For all 23 cases at least one of the pairs of loading conditions has a statistically significant decrease in hip flexion as loading increases. Physically this means that participants tend to lean forward less as loading increases. Since decreased hip flexion results in an increase in anterior pelvic tilt, this can lead to an increase in risk for anterior hip pain and muscle strain.
 
 ### Hip Adduction
-![Mixed Effects Model for Hip Adduction Angle (l) Across Loading](images/mem_chart_HipAdduction(l).png)
-![Mixed Effects Model for Hip Adduction Angle (r) Across Loading](images/mem_chart_HipAdduction(r).png)
+::: {layout-ncol=2}
+
+![](images/mem_chart_HipAdduction(l).png)
+
+![](images/mem_chart_HipAdduction(r).png)
+
+:::
+
+[Mixed Effects Model for Hip Adduction Angle Across Loading]{.figure-caption}
 
 7 participants showed significant change across loading for hip adduction in the left leg, as did 10 participants for the right leg. For 14 of these 17 cases at least one of the pairs of loading conditions has a statistically significant increase in hip adduction as loading increases. Physically this means that the participants' thighs tend to move towards the midline as their hips angle inwards. Since hip adduction is a proxy for knee valgus, this also means that the knees tend to cave inwards. Based on the literature discussed previously, as knee valgus increases, injury risk increases as well, meaning that there is a trend toward higher injury risk as loading increases.
 
@@ -45,8 +59,8 @@ Based on a one-way ANOVA and 3 pairs of two-sided t-tests, adjusted using the Bo
 ### Limitations
 One limitation to consider regarding this analysis is that holding a weight in front of the body can cause people to naturally lean back and stand in a more upright position, affecting both hip flexion and trunk extension. This means that the decrease in hip flexion and increase in trunk extension could be attributed to the way that the load is applied rather than the load itself.
 
-### Full Results for Each Participant
-For a complete view of statistically significant differences between loading conditions, the statistically significant angles are pictured below in bar charts for each participant individually.
+### Full Results by Participant
+For a complete view of all statistically significant differences between loading conditions, each participants' results are plotted individually below.
 
 <details>
 <summary> Click to view Bar Chart for Participant A </summary>
