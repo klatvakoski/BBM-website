@@ -67,10 +67,19 @@ For each participant with statistically significant differences between loading 
 ### Participant N
 ![Bar Chart for Participant N](images/within_bar_chart_N.png)
 
-As we continue our data analysis, we will also include a table of the angles and p-values as another way to group this data more comprehensively.
+
+To visualize trends across this data, the angles for which the most participants showed statistical significance across at least one pair of loading conditions were plotted with a mixed effects model. This included hip flexion, hip adduction, and trunk extension.
+
+ADD PLOTS
 
 ## Discussion
 
-Based on a one-way ANOVA and 3 pairs of two-sided t-tests, adjusted using the Bonferroni correction, every participant had at least one angle that showed a statistically significant change between loading conditions. Across several participants, there is a decrease in hip flexion angle as the weight increases (i.e. participants tend to lean less far forward). Additionally, many participants showed increased hip adduction (thigh moving towards the midline) over increased loading. For half of the participants, trunk extension increased over loading. 
+Based on a one-way ANOVA and 3 pairs of two-sided t-tests, adjusted using the Bonferroni correction, every participant had at least one angle that showed a statistically significant change (p < 0.05) between loading conditions. 
 
-These results tentatively confirm our hypothesis. The hip adduction angle, as a proxy for knee valgus angle, showed an increase as weight increases, which matches our expectation of a worsening squat form with increasing load. Trunk extension follows the same pattern. The decrease in hip flexion that we noticed matches our expectation for participants squatting lower than optimal as heavier weight is added.
+Hip Flexion: 12 participants showed significant change across loading for hip flexion in the left leg, as did 11 participants for the right leg. For all 23 cases at least one of the pairs of loading conditions has a statistically significant decrease in hip flexion as loading increases. Physically this means that participants tend to lean forward less as loading increases. Since decreased hip flexion results in an increase in anterior pelvic tilt, this can lead to an increase in risk for anterior hip pain and muscle strain.
+
+Hip Adduction: 7 participants showed significant change across loading for hip adduction in the left leg, as did 10 participants for the right leg. For 14 of these 17 cases at least one of the pairs of loading conditions has a statistically significant increase in hip adduction as loading increases. Physically this means that the participants' thighs tend to move towards the midline as their hips angle inwards. Since hip adduction is a proxy for knee valgus, this also means that the knees tend to cave inwards. Based on the literature discussed previously, as knee valgus increases, injury risk increases as well, meaning that there is a trend toward higher injury risk as loading increases.
+
+Trunk Extension: 11 participants showed significant change across loading for trunk extension. For 9 of these 11 cases at least one of the pairs of loading conditions has a statistically significant increase in trunk extension as loading increases. Physically this means that participants tend to arch more while squatting, which has been found to decrease a person's tolerance to compressive loads. This supports the hypothesis that increased loading could trend to higher injury risk.
+
+One limitation to consider regarding this analysis is that holding a weight in front of the body can cause people to naturally lean back and stand in a more upright position, affecting both hip flexion and trunk extension. This means that the decrease in hip flexion and increase in trunk extension could be attributed to the way that the load is applied rather than the load itself.

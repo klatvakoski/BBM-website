@@ -35,13 +35,11 @@ From these foundational movements, there are many common joint kinematics that a
 <figure>
 ::: {#trio layout="[26, 29, 45]"}
 
-![](images/skele_sagittal.png)
-{height="400px"}
+![](images/skele_sagittal.jpeg){height="400px"}
 
-![](images/skele_frontal.png)
-{height="400px"}
+![](images/skele_frontal.jpeg){height="400px"}
 
-![](images/skele_transverse.png){height="400px"}
+![](images/skele_transverse.jpeg){height="400px"}
 
 :::
 <figcaption>Foundational kinematics for the hip, knee, and ankle in the sagittal, frontal, and transverse planes (Modified from Sohn and Koo, 2023).</figcaption>

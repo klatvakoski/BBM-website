@@ -3,9 +3,13 @@ title: "Reference Info"
 
 
 ---
+## Acknowledgements
+
+Thank you to Prof. Sinopoli for her advice and support as our advisor for this project. Thank you to Prof Barry for supporting this class. Thank you as well to our peer reviewers: Adam, Angel, and Max for their critique and feedback. Finally, we appreciate all the people that participated in our study and helped make this possible!
+
 ## AI Acknowledgement
 
-The team used AI in order to help with data coding, particularly to learn about coding techniques or functions that we were not familiar with. This included the code for statistical analyses and data extraction and processing from OpenCap. Any generated code was reviewed by a team member, tested to ensure that it ran correctly, and fully understood before it was implemented. Gemini was used for all AI queries since the Gemini-Mudd agreement protects the data that is given to Gemini. No participant data was entered into any AI models.
+The team used AI in order to help with coding, particularly to learn about coding techniques or functions that we were not familiar with. This included the code for statistical analyses and data extraction and processing from OpenCap. Any generated code was reviewed by a team member, tested to ensure that it ran correctly, and fully understood before it was implemented. Gemini was used for all AI queries since the Gemini-Mudd agreement protects the data that is given to Gemini. No participant data was entered into any AI models.
 
 ## GitHub Repository for Code
 
