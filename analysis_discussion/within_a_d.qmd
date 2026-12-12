@@ -26,14 +26,14 @@ The following data was found comparing the average angle maximum or minimums acr
 Based on a one-way ANOVA and 3 pairs of two-sided t-tests, adjusted using the Bonferroni correction, every participant had at least one angle that showed a statistically significant change (p < 0.05) between loading conditions. 
 
 ### Hip Flexion
-![Mixed Effects Model for Hip Flexion Angle Across Loading](images/mem_chart_HipFlexion(l).png)
-![Mixed Effects Model for Hip Flexion Angle Across Loading](images/mem_chart_HipFlexion(r).png)
+![Mixed Effects Model for Hip Flexion Angle (l) Across Loading](images/mem_chart_HipFlexion(l).png)
+![Mixed Effects Model for Hip Flexion Angle (r) Across Loading](images/mem_chart_HipFlexion(r).png)
 
 12 participants showed significant change across loading for hip flexion in the left leg, as did 11 participants for the right leg. For all 23 cases at least one of the pairs of loading conditions has a statistically significant decrease in hip flexion as loading increases. Physically this means that participants tend to lean forward less as loading increases. Since decreased hip flexion results in an increase in anterior pelvic tilt, this can lead to an increase in risk for anterior hip pain and muscle strain.
 
 ### Hip Adduction
-![Mixed Effects Model for Hip Adduction Angle Across Loading](images/mem_chart_HipAdduction(l).png)
-![Mixed Effects Model for Hip Adduction Angle Across Loading](images/mem_chart_HipAdduction(r).png)
+![Mixed Effects Model for Hip Adduction Angle (l) Across Loading](images/mem_chart_HipAdduction(l).png)
+![Mixed Effects Model for Hip Adduction Angle (r) Across Loading](images/mem_chart_HipAdduction(r).png)
 
 7 participants showed significant change across loading for hip adduction in the left leg, as did 10 participants for the right leg. For 14 of these 17 cases at least one of the pairs of loading conditions has a statistically significant increase in hip adduction as loading increases. Physically this means that the participants' thighs tend to move towards the midline as their hips angle inwards. Since hip adduction is a proxy for knee valgus, this also means that the knees tend to cave inwards. Based on the literature discussed previously, as knee valgus increases, injury risk increases as well, meaning that there is a trend toward higher injury risk as loading increases.
 
@@ -46,46 +46,74 @@ Based on a one-way ANOVA and 3 pairs of two-sided t-tests, adjusted using the Bo
 One limitation to consider regarding this analysis is that holding a weight in front of the body can cause people to naturally lean back and stand in a more upright position, affecting both hip flexion and trunk extension. This means that the decrease in hip flexion and increase in trunk extension could be attributed to the way that the load is applied rather than the load itself.
 
 ### Full Results for Each Participant
-For each participant with statistically significant differences between loading conditions, the statistically significant angles are pictured below in a bar chart.
+For a complete view of statistically significant differences between loading conditions, the statistically significant angles are pictured below in bar charts for each participant individually.
 
-### Participant A
-![Bar Chart for Participant A](images/within_bar_chart_A.png)
+<details>
+<summary> Click to view Bar Chart for Participant A </summary>
+![](images/within_bar_chart_A.png)
+</details>
 
-### Participant B
-![Bar Chart for Participant B](images/within_bar_chart_B.png)
+<details>
+<summary> Click to view Bar Chart for Participant B </summary>
+![](images/within_bar_chart_B.png)
+</details>
 
-### Participant C
-![Bar Chart for Participant C](images/within_bar_chart_C.png)
+<details>
+<summary> Click to view Bar Chart for Participant C </summary>
+![](images/within_bar_chart_C.png)
+</details>
 
-### Participant D
-![Bar Chart for Participant D](images/within_bar_chart_D.png)
+<details>
+<summary> Click to view Bar Chart for Participant D </summary>
+![](images/within_bar_chart_D.png)
+</details>
 
-### Participant E
-![Bar Chart for Participant E](images/within_bar_chart_E.png)
+<details>
+<summary> Click to view Bar Chart for Participant E </summary>
+![](images/within_bar_chart_E.png)
+</details>
 
-### Participant F
-![Bar Chart for Participant F](images/within_bar_chart_F.png)
+<details>
+<summary> Click to view Bar Chart for Participant F </summary>
+![](images/within_bar_chart_F.png)
+</details>
 
-### Participant G
-![Bar Chart for Participant G](images/within_bar_chart_G.png)
+<details>
+<summary> Click to view Bar Chart for Participant G </summary>
+![](images/within_bar_chart_G.png)
+</details>
 
-### Participant H
-![Bar Chart for Participant H](images/within_bar_chart_H.png)
+<details>
+<summary> Click to view Bar Chart for Participant H </summary>
+![](images/within_bar_chart_H.png)
+</details>
 
-### Participant I
-![Bar Chart for Participant I](images/within_bar_chart_I.png)
+<details>
+<summary> Click to view Bar Chart for Participant I </summary>
+![](images/within_bar_chart_I.png)
+</details>
 
-### Participant J
-![Bar Chart for Participant J](images/within_bar_chart_J.png)
+<details>
+<summary> Click to view Bar Chart for Participant J </summary>
+![](images/within_bar_chart_J.png)
+</details>
 
-### Participant K
-![Bar Chart for Participant K](images/within_bar_chart_K.png)
+<details>
+<summary> Click to view Bar Chart for Participant K </summary>
+![](images/within_bar_chart_K.png)
+</details>
 
-### Participant L
-![Bar Chart for Participant L](images/within_bar_chart_L.png)
+<details>
+<summary> Click to view Bar Chart for Participant L </summary>
+![](images/within_bar_chart_L.png)
+</details>
 
-### Participant M
-![Bar Chart for Participant M](images/within_bar_chart_M.png)
+<details>
+<summary> Click to view Bar Chart for Participant M </summary>
+![](images/within_bar_chart_M.png)
+</details>
 
-### Participant N
-![Bar Chart for Participant N](images/within_bar_chart_N.png)
+<details>
+<summary> Click to view Bar Chart for Participant N </summary>
+![](images/within_bar_chart_N.png)
+</details>
