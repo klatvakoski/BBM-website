@@ -7,6 +7,13 @@
     "text": "Thank you to Prof. Sinopoli for her advice and support as our advisor for this project. Thank you to Prof Barry for supporting this class. Thank you as well to our peer reviewers: Adam, Angel, and Max for their critique and feedback. Finally, we appreciate all the people that participated in our study and helped make this possible!"
   },
   {
+    "objectID": "sources.html#acknowledgements",
+    "href": "sources.html#acknowledgements",
+    "title": "Reference Info",
+    "section": "",
+    "text": "Thank you to Prof. Sinopoli for her advice and support as our advisor for this project. Thank you to Prof Barry for supporting this class. Thank you as well to our peer reviewers: Adam, Angel, and Max for their critique and feedback. Finally, we appreciate all the people that participated in our study and helped make this possible!"
+  },
+  {
     "objectID": "sources.html#ai-acknowledgement",
     "href": "sources.html#ai-acknowledgement",
     "title": "Reference Info",
@@ -119,6 +126,20 @@
     "text": "Discussion\nBased on a one-way ANOVA and 3 pairs of two-sided t-tests, adjusted using the Bonferroni correction, every participant had at least one angle that showed a statistically significant change (p &lt; 0.05) between loading conditions.\nHip Flexion: 12 participants showed significant change across loading for hip flexion in the left leg, as did 11 participants for the right leg. For all 23 cases at least one of the pairs of loading conditions has a statistically significant decrease in hip flexion as loading increases. Physically this means that participants tend to lean forward less as loading increases. Since decreased hip flexion results in an increase in anterior pelvic tilt, this can lead to an increase in risk for anterior hip pain and muscle strain.\nHip Adduction: 7 participants showed significant change across loading for hip adduction in the left leg, as did 10 participants for the right leg. For 14 of these 17 cases at least one of the pairs of loading conditions has a statistically significant increase in hip adduction as loading increases. Physically this means that the participants’ thighs tend to move towards the midline as their hips angle inwards. Since hip adduction is a proxy for knee valgus, this also means that the knees tend to cave inwards. Based on the literature discussed previously, as knee valgus increases, injury risk increases as well, meaning that there is a trend toward higher injury risk as loading increases.\nTrunk Extension: 11 participants showed significant change across loading for trunk extension. For 9 of these 11 cases at least one of the pairs of loading conditions has a statistically significant increase in trunk extension as loading increases. Physically this means that participants tend to arch more while squatting, which has been found to decrease a person’s tolerance to compressive loads. This supports the hypothesis that increased loading could trend to higher injury risk.\nOne limitation to consider regarding this analysis is that holding a weight in front of the body can cause people to naturally lean back and stand in a more upright position, affecting both hip flexion and trunk extension. This means that the decrease in hip flexion and increase in trunk extension could be attributed to the way that the load is applied rather than the load itself."
   },
   {
+    "objectID": "conclusions/conclusions.html",
+    "href": "conclusions/conclusions.html",
+    "title": "Implications",
+    "section": "",
+    "text": "In response to our three research questions, we can conclude that:\n\nAs loading increases, hip adduction and trunk extension tend to increase while hip adduction tends to decrease.\nThese changes are positively correlated with injury risk, meaning that an increase in loading tends to increase injury risk during a squat.\nThere was no statistically significant difference between trained and untrained groups. The increased injury risk patterns found in this study match those found in previous literature, confirming that increased loading can lead to increased injury risk.\n\nThese results are significant because squats are fundamental to everyday movements, so injury risk in these movements could be incredibly impactful. It is important to note that these trends do not imply that every squat with loading will cause injury, but rather that they cause greater risk. Understanding this risk can inform training and rehabilitation such that professionals pay more attention to form, especially with increased loading."
+  },
+  {
+    "objectID": "conclusions/conclusions.html#conclusions",
+    "href": "conclusions/conclusions.html#conclusions",
+    "title": "Implications",
+    "section": "",
+    "text": "In response to our three research questions, we can conclude that:\n\nAs loading increases, hip adduction and trunk extension tend to increase while hip adduction tends to decrease.\nThese changes are positively correlated with injury risk, meaning that an increase in loading tends to increase injury risk during a squat.\nThere was no statistically significant difference between trained and untrained groups. The increased injury risk patterns found in this study match those found in previous literature, confirming that increased loading can lead to increased injury risk.\n\nThese results are significant because squats are fundamental to everyday movements, so injury risk in these movements could be incredibly impactful. It is important to note that these trends do not imply that every squat with loading will cause injury, but rather that they cause greater risk. Understanding this risk can inform training and rehabilitation such that professionals pay more attention to form, especially with increased loading."
+  },
+  {
     "objectID": "conclusions/conclusions.html#future-work",
     "href": "conclusions/conclusions.html#future-work",
     "title": "Implications",
@@ -152,26 +173,5 @@
     "title": "Methods",
     "section": "Data processing",
     "text": "Data processing\nA python pipeline was used to process and analyze the data. OpenCap data was pulled off of OpenCap using a batch download script from OpenCap. A function based off of the existing OpenColab notebook pulled the data for the relevant joint angles during each squat at each loading condition for one participant (Mokhtarzadeh et al., 2022). It removed the first half second of data (to eliminate initial noise), plotted the data, and then output a matrix of maximum and minimum relevant joint angles for each squat at each loading condition. This was done for each participant. The scipy and stats python packages were incorporated in custom functions for statistical analysis. A diagram of the data processing pipeline is shown below. The GitHub repository containing this pipeline is included on the Reference Info page of this website.\n\n\n\nData processing pipeline\n\n\nThe following angles were analyzed in this study: hip flexion, hip adduction angle (as a proxy for knee valgus angle), hip internal rotation (reported as hip rotation), knee flexion angle (reported as knee angle), and trunk extension angle. This resulted in a total of nine joint angles as all but trunk extension were measured on both the right and left side of the body. These are all angles that are frequently studied in the literature when looking at squats. These angles were analyzed both within participants and between participant groups.\nFor each squat, the maximums of hip flexion angle, hip rotation angle, and knee angle were extracted. Since the extremes of interest for hip adduction angle and trunk extension angle are reported as negative values from OpenCap, and the minimums of each of these angles were extracted. To standardize across plots, we present the absolute value of the all of these angles.\nIn the between-participant analysis, each participant’s angle data for a specific loading condition was averaged. Then, the average angle per condition were grouped into two datasets based on whether the participant was trained or untrained. Two-sided t-tests were performed between each angle at each loading condition. In the within-participant analysis, each participant was analyzed individually. Each angle’s data (five data points from the five squats) was compared between the three loading conditions using a one-way ANOVA test. If the test was significant (p &lt; 0.05), two-sided t-tests were performed between each loading condition (three tests). A Bonferroni correction was applied to account for running multiple statistical analyses at once."
-  },
-  {
-    "objectID": "conclusions/conclusions.html",
-    "href": "conclusions/conclusions.html",
-    "title": "Implications",
-    "section": "",
-    "text": "In response to our three research questions, we can conclude that: - As loading increases, hip adduction and trunk extension tend to increase while hip adduction tends to decrease. - These changes are positively correlated with injury risk, meaning that an increase in loading tends to increase injury risk during a squat. - There was no statistically significant difference between trained and untrained groups. The increased injury risk patterns found in this study match those found in previous literature, confirming that increased loading can lead to increased injury risk.\nThese results are significant because squats are fundamental to everyday movements, so injury risk in these movements could be incredibly impactful. It is important to note that these trends do not imply that every squat with loading will cause injury, but rather that they cause greater risk. Understanding this risk can inform training and rehabilitation such that professionals pay more attention to form, especially with increased loading."
-  },
-  {
-    "objectID": "conclusions/conclusions.html#conclusions",
-    "href": "conclusions/conclusions.html#conclusions",
-    "title": "Implications",
-    "section": "",
-    "text": "In response to our three research questions, we can conclude that: - As loading increases, hip adduction and trunk extension tend to increase while hip adduction tends to decrease. - These changes are positively correlated with injury risk, meaning that an increase in loading tends to increase injury risk during a squat. - There was no statistically significant difference between trained and untrained groups. The increased injury risk patterns found in this study match those found in previous literature, confirming that increased loading can lead to increased injury risk.\nThese results are significant because squats are fundamental to everyday movements, so injury risk in these movements could be incredibly impactful. It is important to note that these trends do not imply that every squat with loading will cause injury, but rather that they cause greater risk. Understanding this risk can inform training and rehabilitation such that professionals pay more attention to form, especially with increased loading."
-  },
-  {
-    "objectID": "sources.html#acknowledgements",
-    "href": "sources.html#acknowledgements",
-    "title": "Reference Info",
-    "section": "",
-    "text": "Thank you to Prof. Sinopoli for her advice and support as our advisor for this project. Thank you to Prof Barry for supporting this class. Thank you as well to our peer reviewers: Adam, Angel, and Max for their critique and feedback. Finally, we appreciate all the people that participated in our study and helped make this possible!"
   }
 ]

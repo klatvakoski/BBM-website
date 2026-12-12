@@ -6,6 +6,7 @@ title: "Implications"
 ## Conclusions
 
 In response to our three research questions, we can conclude that:
+
 - As loading increases, hip adduction and trunk extension tend to increase while hip adduction tends to decrease.
 - These changes are positively correlated with injury risk, meaning that an increase in loading tends to increase injury risk during a squat.
 - There was no statistically significant difference between trained and untrained groups. The increased injury risk patterns found in this study match those found in previous literature, confirming that increased loading can lead to increased injury risk.
