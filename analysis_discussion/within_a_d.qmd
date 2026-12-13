@@ -60,6 +60,13 @@ Based on a one-way ANOVA and 3 pairs of two-sided t-tests, adjusted using the Bo
 ## Limitations
 One limitation to consider regarding this analysis is that holding a weight in front of the body can cause people to naturally lean back and stand in a more upright position, affecting both hip flexion and trunk extension. This means that the decrease in hip flexion and increase in trunk extension could be attributed to the way that the load is applied rather than the load itself.
 
+## Other Angles
+While hip rotation and knee angle were also extracted, no particularly significant trends were found.
+
+We hypothesized that a decrease in hip flexion would be matched by an increase in knee angle as participants squat lower. However, only two participants showed a statistically significant increase in knee angle (one participant with both legs significant and the other with only the right leg significant). One participant showed a statistically significant decrease in both legs. This means that the decrease in hip flexion is independent of knee angle, so an increase in loading leads to participants leaning forward less but not squatting lower.
+
+For hip rotation, there was no significant trend across participants since there were 7 participants that showed a statisitically significant increase in hip rotation for at least one leg and 5 participants that showed a statisitically significant decrease in hip rotation for at least one leg. Participants L and N both were exceptions since they showed both significant increases and decreases in the same leg as loading increased.
+
 ## Full Results by Participant
 For a complete view of all statistically significant differences between loading conditions, each participants' results are plotted individually below.
 
