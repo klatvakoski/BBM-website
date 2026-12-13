@@ -37,7 +37,7 @@ Based on a one-way ANOVA and 3 pairs of two-sided t-tests, adjusted using the Bo
 
 [Mixed Effects Model for Hip Flexion Angle Across Loading]{.figure-caption}
 
-12 participants showed significant change across loading for hip flexion in the left leg, as did 11 participants for the right leg. For all 23 cases at least one of the pairs of loading conditions has a statistically significant decrease in hip flexion as loading increases. Physically this means that participants tend to lean forward less as loading increases. Since decreased hip flexion results in an increase in anterior pelvic tilt, this can lead to an increase in risk for anterior hip pain and muscle strain.
+12 participants show significant change across loading for hip flexion in the left leg, as do 11 participants for the right leg. For all 23 cases at least one of the pairs of loading conditions has a statistically significant decrease in hip flexion as loading increases. Physically this means that participants tend to lean forward less as loading increases. Since decreased hip flexion results in an increase in anterior pelvic tilt, this can lead to an increase in risk for anterior hip pain and muscle strain.
 
 ### Hip Adduction
 ::: {layout-ncol=2}
@@ -50,12 +50,12 @@ Based on a one-way ANOVA and 3 pairs of two-sided t-tests, adjusted using the Bo
 
 [Mixed Effects Model for Hip Adduction Angle Across Loading]{.figure-caption}
 
-7 participants showed significant change across loading for hip adduction in the left leg, as did 10 participants for the right leg. For 14 of these 17 cases at least one of the pairs of loading conditions has a statistically significant increase in hip adduction as loading increases. Physically this means that the participants' thighs tend to move towards the midline as their hips angle inwards. Since hip adduction is a proxy for knee valgus, this also means that the knees tend to cave inwards. Based on the literature discussed previously, as knee valgus increases, injury risk increases as well, meaning that there is a trend toward higher injury risk as loading increases.
+7 participants show significant change across loading for hip adduction in the left leg, as do 10 participants for the right leg. For 14 of these 17 cases at least one of the pairs of loading conditions has a statistically significant increase in hip adduction as loading increases. Physically this means that the participants' thighs tend to move towards the midline as their hips angle inwards. Since hip adduction is a proxy for knee valgus, this also means that the knees tend to cave inwards. Based on the literature discussed previously, as knee valgus increases, injury risk increases as well, meaning that there is a trend toward higher injury risk as loading increases.
 
 ### Trunk Extension
 ![Mixed Effects Model for Trunk Extension Angle Across Loading](images/mem_chart_TrunkExtension.png)
 
-11 participants showed significant change across loading for trunk extension. For 9 of these 11 cases at least one of the pairs of loading conditions has a statistically significant increase in trunk extension as loading increases. Physically this means that participants tend to arch more while squatting, which has been found to decrease a person's tolerance to compressive loads. This supports the hypothesis that increased loading could trend to higher injury risk.
+11 participants show significant change across loading for trunk extension. For 9 of these 11 cases at least one of the pairs of loading conditions has a statistically significant increase in trunk extension as loading increases. Physically this means that participants tend to arch more while squatting, which has been found to decrease a person's tolerance to compressive loads. This supports the hypothesis that increased loading could trend to higher injury risk.
 
 ## Limitations
 One limitation to consider regarding this analysis is that holding a weight in front of the body can cause people to naturally lean back and stand in a more upright position, affecting both hip flexion and trunk extension. This means that the decrease in hip flexion and increase in trunk extension could be attributed to the way that the load is applied rather than the load itself.
@@ -63,9 +63,9 @@ One limitation to consider regarding this analysis is that holding a weight in f
 ## Other Angles
 While hip rotation and knee angle were also extracted, no particularly significant trends were found.
 
-We hypothesized that a decrease in hip flexion would be matched by an increase in knee angle as participants squat lower. However, only two participants showed a statistically significant increase in knee angle (one participant with both legs significant and the other with only the right leg significant). One participant showed a statistically significant decrease in both legs. This means that the decrease in hip flexion is independent of knee angle, so an increase in loading leads to participants leaning forward less but not squatting lower.
+We hypothesized that a decrease in hip flexion would be matched by an increase in knee angle as participants both lean forward less and squat lower. However, only two participants show a statistically significant increase in knee angle (one participant with both legs significant and the other with only the right leg significant). One participant shows a statistically significant decrease in both legs. This means that the decrease in hip flexion is independent of knee angle, so an increase in loading leads to participants leaning forward less but not squatting lower.
 
-For hip rotation, there was no significant trend across participants since there were 7 participants that showed a statisitically significant increase in hip rotation for at least one leg and 5 participants that showed a statisitically significant decrease in hip rotation for at least one leg. Participants L and N both were exceptions since they showed both significant increases and decreases in the same leg as loading increased.
+For hip rotation, there is no significant trend across participants since there are 7 participants that show a statisitically significant increase in hip rotation for at least one leg and 5 participants that show a statisitically significant decrease in hip rotation for at least one leg. Participants L and N both are exceptions since they show both significant increases and decreases in the same leg as loading increases.
 
 ## Full Results by Participant
 For a complete view of all statistically significant differences between loading conditions, each participants' results are plotted individually below.
