@@ -33,7 +33,7 @@ Many studies have looked at proper squat form and measured associated kinematics
 From these foundational movements, there are many common joint kinematics that are studied in squat analyses such as knee internal/external rotation, hip internal/external rotation, hip adduction/abduction, knee flexion/extension, hip flexion/extension, and trunk flexion (which is determined by hip and knee flexion) (Straub and Powers, 2024).
 
 <figure>
-::: {#trio layout="[26, 29, 45]"}
+::: {#trio layout="[30, 33, 34]"}
 
 ![](images/skele_sagittal.jpeg){height="400px"}
 

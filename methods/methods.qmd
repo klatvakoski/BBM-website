@@ -32,7 +32,7 @@ At the start of a session, the following information was provided to setup a par
 Each round of 5 squats was captured together in one OpenCap video. Between rounds, participants took a 2-minute rest to minimize any possible effects of fatigue (Martorelli et al., 2015). For the first round of squatting (0% loading case) the participant was asked to put a hand in the air and then drop it before starting the squats in order to synchronize the cameras (Mobilize Center, 2022). For the 10% and 25% loading cases, the participants were instructed to hold a dumbbell in front of them while squatting. A new session was started each time a new participant’s data was recorded. An example of the video captured is shown below.
 
 ::: {style="text-align: center;"}
-{{< video videos\ParticipantJ_blur.mp4 width="800" height="450">}}
+{{< video videos\ParticipantJblur.mp4 width="800" height="450">}}
 Participant J performing squats for unweighted loading condition.
 :::
 
