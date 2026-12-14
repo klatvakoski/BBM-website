@@ -9,10 +9,11 @@ We would like to thank Prof. Sinopoli, our advisor, for her advice and support t
 
 ## AI Acknowledgement
 
-The team used AI in order to help with coding, particularly to learn about coding techniques or functions that we were not familiar with. This included the code for statistical analyses and data extraction and processing from OpenCap. Any generated code was reviewed by a team member, tested to ensure that it ran correctly, and fully understood before it was implemented. Gemini was used for all AI queries since the Gemini-Mudd agreement protects the data that is given to Gemini. No participant data was entered into any AI models.
+The team used AI in order to help with coding, particularly to learn about coding techniques or functions that we were not familiar with. This included the code for statistical analyses and the code for data extraction and processing from OpenCap. Any generated code was reviewed by a team member, tested to ensure that it ran correctly, and fully understood before it was implemented. Gemini was used for all AI queries since the Gemini-Mudd agreement protects the data that is given to Gemini. No participant data was entered into any AI models.
 
 ## GitHub Repository for Code
 
+[https://github.com/annchang05/BBM](https://github.com/annchang05/BBM)
 
 ## References
 
