@@ -1,5 +1,5 @@
 ---
-title: "Analysis and Discussion Between Participants"
+title: "Between Participants Resuslts & Analysis"
 
 ---
 ## Predictions
@@ -8,7 +8,7 @@ Participants were grouped as "trained" or "untrained" based on the level of form
 The trained group had a mean height of 64 inches (SD = 2.7), weight of 134lbs (SD = 30.0), and age of 20 years (SD = 1.3). The untrained group a mean height of 66 inches (SD = 2.5), weight of 133lbs (SD = 18.2), and age of 20 years (SD = 1.1).
 
 ## Results
-The following data was found between participants, comparing the average angle maximum or minimums between trained and untrained participants for each of the 3 weight conditions. 
+The following data was found between participants for each of the 3 weight conditions. Each plot shows the average maximum absolute value of each of the nine angles extracted for both trained and untrained participants.
 
 ![Bar Chart Between Participants for Unweighted Condition](images/between_bar_chart_unweighted.png)
 ![Bar Chart Between Participants for 10% Loading Condition](images/between_bar_chart_weighted_10p.png)
