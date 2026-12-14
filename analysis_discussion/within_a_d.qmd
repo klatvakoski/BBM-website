@@ -16,7 +16,7 @@ For each participant, we extracted the following angles:
 
 Here is an example of what one set of squats would look like for each participant:
 
-![Example Angles Extracted for Participant H? (unweighted condition) Across Time (s)](images/example_angles_plot.png) 
+![Example Angles Extracted for Participant H (unweighted condition) Across Time](images/example_angles_plot.png) 
 
 
 The angles of interest for hip adduction and trunk extension are reported as negative values for the squats over time, but to normalize our data, we have used the absolute value of each of these minimums. Therefore, all future data presents these as positive values. When referring to "greater hip adduction" or "greater trunk extension," we are referring to a more negative angle in the pure extracted data, which corresponds to the larger absolute value shown in our plots.
