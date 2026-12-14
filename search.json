@@ -79,70 +79,70 @@
   {
     "objectID": "analysis_discussion/between_a_d.html",
     "href": "analysis_discussion/between_a_d.html",
-    "title": "Analysis and Discussion Between Participants",
+    "title": "Between Participants Resuslts & Analysis",
     "section": "",
     "text": "Participants were grouped as “trained” or “untrained” based on the level of formal squat form coaching that they have received. Between the two groups of more experienced and less experienced participants, we expected to see differences in the hip rotation angle and hip adduction angle. Lorenzetti et al. (2018) found that these two angles change based on foot angle and stance width, something that we expected trained squatters to do differently than untrained squatters.\nThe trained group had a mean height of 64 inches (SD = 2.7), weight of 134lbs (SD = 30.0), and age of 20 years (SD = 1.3). The untrained group a mean height of 66 inches (SD = 2.5), weight of 133lbs (SD = 18.2), and age of 20 years (SD = 1.1)."
   },
   {
     "objectID": "analysis_discussion/between_a_d.html#predictions",
     "href": "analysis_discussion/between_a_d.html#predictions",
-    "title": "Analysis and Discussion Between Participants",
+    "title": "Between Participants Resuslts & Analysis",
     "section": "",
     "text": "Participants were grouped as “trained” or “untrained” based on the level of formal squat form coaching that they have received. Between the two groups of more experienced and less experienced participants, we expected to see differences in the hip rotation angle and hip adduction angle. Lorenzetti et al. (2018) found that these two angles change based on foot angle and stance width, something that we expected trained squatters to do differently than untrained squatters.\nThe trained group had a mean height of 64 inches (SD = 2.7), weight of 134lbs (SD = 30.0), and age of 20 years (SD = 1.3). The untrained group a mean height of 66 inches (SD = 2.5), weight of 133lbs (SD = 18.2), and age of 20 years (SD = 1.1)."
   },
   {
     "objectID": "analysis_discussion/between_a_d.html#results",
     "href": "analysis_discussion/between_a_d.html#results",
-    "title": "Analysis and Discussion Between Participants",
+    "title": "Between Participants Resuslts & Analysis",
     "section": "Results",
-    "text": "Results\nThe following data was found between participants, comparing the average angle maximum or minimums between trained and untrained participants for each of the 3 weight conditions."
+    "text": "Results\nThe following data was found between participants for each of the 3 weight conditions. Each plot shows the average maximum absolute value of each of the nine angles extracted for both trained and untrained participants."
   },
   {
     "objectID": "analysis_discussion/between_a_d.html#discussion",
     "href": "analysis_discussion/between_a_d.html#discussion",
-    "title": "Analysis and Discussion Between Participants",
+    "title": "Between Participants Resuslts & Analysis",
     "section": "Discussion",
     "text": "Discussion\nBased on a two-sided t-test, none of the p-values between trained and untrained participants were found to be statistically significant (for p &lt; 0.05). Visually, the greatest difference between trained and untrained participants is seen for the knee angles, with trained participants tending to have greater peak knee flexion than untrained participants, indicating that they are performing deeper squats. There was also a difference seen for the trunk extension, with trained participants generally experiencing greater extension angles, meaning that they tend to arch more during the squat. P-values for the differences in knee angles tended to be between 0.1 and 0.2 and p-values for the differences in trunk extension tended to be between 0.2 and 0.4, so not statistically significant despite the visual difference. In general, the pattern between trained and untrained participants was similar across all three loading conditions; the relationship stays approximately the same.\nThe lack of statistical significance between training groups is in part due to participants experiencing a wide range of angles regardless of training group, resulting in the large standard deviations shown in the graphs. Furthermore, the small group sizes (nine trained and five untrained participants) likely contributes to large p-values as well.\nThese comparisons contradict our hypothesis that there would primarily be a difference in the hip rotation angle and the hip adduction angle. Part of this result could be due to the fact that the coaching the trained participants received was not in a professional setting focused in particular on squats; rather trained participants often received general coaching advice instead of specific tips on form. All of our participants were college-aged students, so this could impact the similarity between trained and untrained groups. As a result, this study is limited in its capacity to measure the effect of coaching on squatting form. Future studies could expand on this by comparing between novice squatters and professionals such as bodybuilders."
   },
   {
     "objectID": "analysis_discussion/within_a_d.html",
     "href": "analysis_discussion/within_a_d.html",
-    "title": "Analysis and Discussion Within Participants",
+    "title": "Within Participants Results & Analysis",
     "section": "",
     "text": "Within participants, as load is added, we expected to see improper form through an increase in knee valgus angle/hip adduction angle and trunk extension. We anticipated that there could be multiple types of improper form. If the participant didn’t squat as low or leaned forward excessively, we expected a decrease in knee flexion angles and an increase in hip flexion angles. If the participant squatted lower, we expected an increase in knee flexion angles and a decrease in hip flexion angles."
   },
   {
     "objectID": "analysis_discussion/within_a_d.html#extracted-angles",
     "href": "analysis_discussion/within_a_d.html#extracted-angles",
-    "title": "Analysis and Discussion Within Participants",
+    "title": "Within Participants Results & Analysis",
     "section": "Extracted Angles",
     "text": "Extracted Angles\nFor each participant, we extracted the following angles:\n\nHip flexion (maximum values)\nHip adduction (minimum values)\nHip rotation (maximum values)\nKnee angle (maximum values)\nTrunk extension (minimum values)\n\nHere is an example of what one set of squats would look like for each participant:\n\n\n\nExample Angles Extracted for Participant _ Across Time\n\n\nThe angles of interest for hip adduction and trunk extension are reported as negative values for the squats over time, but to normalize our data, we have used the absolute value of each of these minimums. Therefore, all future data presents these as positive values. When referring to “greater hip adduction” or “greater trunk extension,” we are referring to a more negative angle in the pure extracted data, which corresponds to the larger absolute value shown in our plots."
   },
   {
     "objectID": "analysis_discussion/within_a_d.html#results-discussion-for-angles-of-interest",
     "href": "analysis_discussion/within_a_d.html#results-discussion-for-angles-of-interest",
-    "title": "Analysis and Discussion Within Participants",
+    "title": "Within Participants Results & Analysis",
     "section": "Results & Discussion for Angles of Interest",
     "text": "Results & Discussion for Angles of Interest\nThe following data was found comparing the average angle maximum or minimums across 3 loading conditions within participants. To visualize trends across this data, the angles for which the most participants showed statistical significance across at least one pair of loading conditions were plotted with a mixed effects model. This included hip flexion, hip adduction, and trunk extension. The full results by participant are provided for reference at the bottom of this page.\nBased on a one-way ANOVA and 3 pairs of two-sided t-tests, adjusted using the Bonferroni correction, every participant had at least one angle that showed a statistically significant change (p &lt; 0.05) between loading conditions.\n\nHip Flexion\n\n\n\n\n\n\n\n\n\n\nMixed Effects Model for Hip Flexion Angle Across Loading\n12 participants show significant change across loading for hip flexion in the left leg, as do 11 participants for the right leg. For all 23 cases at least one of the pairs of loading conditions has a statistically significant decrease in hip flexion as loading increases. Physically this means that participants tend to lean forward less as loading increases. Since decreased hip flexion results in an increase in anterior pelvic tilt, this can lead to an increase in risk for anterior hip pain and muscle strain.\n\n\nHip Adduction\n\n\n\n\n\n\n\n\n\n\nMixed Effects Model for Hip Adduction Angle Across Loading\n7 participants show significant change across loading for hip adduction in the left leg, as do 10 participants for the right leg. For 14 of these 17 cases at least one of the pairs of loading conditions has a statistically significant increase in hip adduction as loading increases. Physically this means that the participants’ thighs tend to move towards the midline as their hips angle inwards. Since hip adduction is a proxy for knee valgus, this also means that the knees tend to cave inwards. Based on the literature discussed previously, as knee valgus increases, injury risk increases as well, meaning that there is a trend toward higher injury risk as loading increases.\n\n\nTrunk Extension\n\n\n\nMixed Effects Model for Trunk Extension Angle Across Loading\n\n\n11 participants show significant change across loading for trunk extension. For 9 of these 11 cases at least one of the pairs of loading conditions has a statistically significant increase in trunk extension as loading increases. Physically this means that participants tend to arch more while squatting, which has been found to decrease a person’s tolerance to compressive loads. This supports the hypothesis that increased loading could trend to higher injury risk."
   },
   {
     "objectID": "analysis_discussion/within_a_d.html#limitations",
     "href": "analysis_discussion/within_a_d.html#limitations",
-    "title": "Analysis and Discussion Within Participants",
+    "title": "Within Participants Results & Analysis",
     "section": "Limitations",
     "text": "Limitations\nOne limitation to consider regarding this analysis is that holding a weight in front of the body can cause people to naturally lean back and stand in a more upright position, affecting both hip flexion and trunk extension. This means that the decrease in hip flexion and increase in trunk extension could be attributed to the way that the load is applied rather than the load itself."
   },
   {
     "objectID": "analysis_discussion/within_a_d.html#other-angles",
     "href": "analysis_discussion/within_a_d.html#other-angles",
-    "title": "Analysis and Discussion Within Participants",
+    "title": "Within Participants Results & Analysis",
     "section": "Other Angles",
     "text": "Other Angles\nWhile hip rotation and knee angle were also extracted, no particularly significant trends were found.\nWe hypothesized that a decrease in hip flexion would be matched by an increase in knee angle as participants both lean forward less and squat lower. However, only two participants show a statistically significant increase in knee angle (one participant with both legs significant and the other with only the right leg significant). One participant shows a statistically significant decrease in both legs. This means that the decrease in hip flexion is independent of knee angle, so an increase in loading leads to participants leaning forward less but not squatting lower.\nFor hip rotation, there is no significant trend across participants since there are 7 participants that show a statisitically significant increase in hip rotation for at least one leg and 5 participants that show a statisitically significant decrease in hip rotation for at least one leg. Participants L and N both are exceptions since they show both significant increases and decreases in the same leg as loading increases."
   },
   {
     "objectID": "analysis_discussion/within_a_d.html#full-results-by-participant",
     "href": "analysis_discussion/within_a_d.html#full-results-by-participant",
-    "title": "Analysis and Discussion Within Participants",
+    "title": "Within Participants Results & Analysis",
     "section": "Full Results by Participant",
     "text": "Full Results by Participant\nFor a complete view of all statistically significant differences between loading conditions, each participants’ results are plotted individually below.\n\n\nClick to view Bar Chart for Participant A\n\n\n\n\n\nClick to view Bar Chart for Participant B\n\n\n\n\n\nClick to view Bar Chart for Participant C\n\n\n\n\n\nClick to view Bar Chart for Participant D\n\n\n\n\n\nClick to view Bar Chart for Participant E\n\n\n\n\n\nClick to view Bar Chart for Participant F\n\n\n\n\n\nClick to view Bar Chart for Participant G\n\n\n\n\n\nClick to view Bar Chart for Participant H\n\n\n\n\n\nClick to view Bar Chart for Participant I\n\n\n\n\n\nClick to view Bar Chart for Participant J\n\n\n\n\n\nClick to view Bar Chart for Participant K\n\n\n\n\n\nClick to view Bar Chart for Participant L\n\n\n\n\n\nClick to view Bar Chart for Participant M\n\n\n\n\n\nClick to view Bar Chart for Participant N"
   },
