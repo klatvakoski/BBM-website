@@ -18,14 +18,14 @@
     "href": "sources.html#ai-acknowledgement",
     "title": "Reference Info",
     "section": "AI Acknowledgement",
-    "text": "AI Acknowledgement\nThe team used AI in order to help with coding, particularly to learn about coding techniques or functions that we were not familiar with. This included the code for statistical analyses and data extraction and processing from OpenCap. Any generated code was reviewed by a team member, tested to ensure that it ran correctly, and fully understood before it was implemented. Gemini was used for all AI queries since the Gemini-Mudd agreement protects the data that is given to Gemini. No participant data was entered into any AI models."
+    "text": "AI Acknowledgement\nThe team used AI in order to help with coding, particularly to learn about coding techniques or functions that we were not familiar with. This included the code for statistical analyses and the code for data extraction and processing from OpenCap. Any generated code was reviewed by a team member, tested to ensure that it ran correctly, and fully understood before it was implemented. Gemini was used for all AI queries since the Gemini-Mudd agreement protects the data that is given to Gemini. No participant data was entered into any AI models."
   },
   {
     "objectID": "sources.html#github-repository-for-code",
     "href": "sources.html#github-repository-for-code",
     "title": "Reference Info",
     "section": "GitHub Repository for Code",
-    "text": "GitHub Repository for Code"
+    "text": "GitHub Repository for Code\nhttps://github.com/annchang05/BBM"
   },
   {
     "objectID": "sources.html#references",
