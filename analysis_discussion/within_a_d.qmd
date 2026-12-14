@@ -65,7 +65,7 @@ While hip rotation and knee angle were also extracted, no particularly significa
 
 We hypothesized that a decrease in hip flexion would be matched by an increase in knee angle as participants both lean forward less and squat lower. However, only two participants show a statistically significant increase in knee angle (one participant with both legs significant and the other with only the right leg significant). One participant shows a statistically significant decrease in both legs. This means that the decrease in hip flexion is independent of knee angle, so an increase in loading leads to participants leaning forward less but not squatting lower.
 
-For hip rotation, there is no significant trend across participants since there are 7 participants that show a statisitically significant increase in hip rotation for at least one leg and 5 participants that show a statisitically significant decrease in hip rotation for at least one leg. Participants L and N both are exceptions since they show both significant increases and decreases in the same leg as loading increases.
+For hip rotation, there is no significant trend across participants since there are 7 participants that show a statistically significant increase in hip rotation for at least one leg and 5 participants that show a statisitically significant decrease in hip rotation for at least one leg. Participants L and N both are exceptions since they show both significant increases and decreases in the same leg as loading increases.
 
 ## Full Results by Participant
 For a complete view of all statistically significant differences between loading conditions, each participants' results are plotted individually below.
