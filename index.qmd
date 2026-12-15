@@ -15,5 +15,5 @@ The objective of this project is to quantify changes in squat biomechanics as lo
 These questions summarize the main objectives:
 
 - How do joint angles change across progressive loading during squatting?
-- Do joint kinematics change such that they no longer match proper form as the load of a squat increases? 
-- How does the above compare between people and to the proper squatting form determined from previous literature?  
+- Do joint kinematics change in a way that increases injury risk as the load of a squat increases? 
+- How do joint kinematics compare between trained and untrained squatters and to injury risk patterns determined from previous literature?  
