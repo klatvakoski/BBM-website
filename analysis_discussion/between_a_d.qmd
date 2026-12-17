@@ -10,9 +10,9 @@ The trained group had a mean height of 64 inches (SD = 2.7), weight of 134 lbs (
 ## Results
 The following data was found between participants for each of the 3 loading conditions. Each plot shows the average extreme absolute value of each of the nine angles extracted for both trained and untrained participants.
 
-![Bar Chart Between Participants for Unweighted Condition](images/between_bar_chart_unweighted.png)
-![Bar Chart Between Participants for 10% Loading Condition](images/between_bar_chart_weighted_10p.png)
-![Bar Chart Between Participants for 25% Loading Condition](images/between_bar_chart_weighted_25p.png)
+![Bar Chart Between Participants for Unweighted Condition](images/between_chart_unweighted.png)
+![Bar Chart Between Participants for 10% Loading Condition](images/between_chart_weighted_10p.png)
+![Bar Chart Between Participants for 25% Loading Condition](images/between_chart_weighted_25p.png)
 
 ## Discussion & Limitations
 
