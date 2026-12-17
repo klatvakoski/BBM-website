@@ -56,7 +56,7 @@ The following data compares the average angle maximums or minimums across 3 load
 11 participants show significant change across loading for trunk extension. For 9 of these 11 cases, at least one of the pairs of loading conditions has a statistically significant increase in trunk extension as loading increases. Physically, this means that participants tend to arch more while squatting, which has been found to decrease a person's tolerance to compressive loads. This supports the hypothesis that increased loading trends toward higher injury risk.
 
 ### Limitations
-One limitation to consider regarding this analysis is that holding a weight in front of the body can cause people to naturally lean back and stand in a more upright position, affecting both hip flexion and trunk extension. This means that the decrease in hip flexion and increase in trunk extension could be attributed to the way that the load is applied rather than the load itself.
+One limitation to consider regarding this analysis is that holding a weight in front of the body can cause people to naturally lean back and stand in a more upright position, affecting both hip flexion and trunk extension. This means that the decrease in hip flexion and increase in trunk extension could be attributed to the way that the load is applied rather than the load itself. However, since the pattern is still visible between the 10% and 25% loading conditions, this shows that the increase in load is still a driving factor.
 
 ## Other Angles
 While hip rotation and knee angle were also extracted, no particularly significant trends were found.

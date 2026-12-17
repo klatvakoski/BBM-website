@@ -14,7 +14,7 @@ In response to our three research questions, we can conclude that:
 These results are significant because squats are fundamental to everyday movements, so injury risk in these movements could be incredibly impactful. It is important to note that these trends do not imply that every squat with loading will cause injury, but rather that loading can affect form in a way that causes greater risk. Understanding this risk can inform training and rehabilitation such that professionals pay more attention to form, especially with increased loading. 
 
 ## Limitations
-Overall, our study is limited by our small sample sizes (14 participants) and our small variance in age demographics (18-22 year olds). Our between groups comparison is limited in two main ways: the minimal difference between trained and untrained groups and our comparison of each group's angle numbers in each loading condition rather than each group's angle trends across loading conditions. Our within participant comparison is limited because the way a weight is held affects both hip flexion and trunk extension, so our results only directly apply to our loading method (a goblet squat). 
+Overall, our study is limited by our small sample sizes (14 participants) and our small variance in age demographics (18-22 year olds). Our between groups comparison is limited in two main ways: the minimal difference between trained and untrained groups and our comparison of each group's angle numbers in each loading condition rather than each group's angle trends across loading conditions. Our within participant comparison is limited because the way a weight is held affects both hip flexion and trunk extension, so our results are specific to our loading method (a goblet squat). 
 
 ## Future Work
 
