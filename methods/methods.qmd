@@ -21,7 +21,7 @@ During the testing slot for each participant, they were reminded that their part
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="images/checkerboard.jpg" class="img-fluid figure-img"></p>
-<figcaption>Checkerboard background for OpenCap calibration.</figcaption>
+<figcaption>Checkerboard background for OpenCap calibration (Uhlrich et al., 2023).</figcaption>
 </figure>
 </div>
 
